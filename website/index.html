@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOSSÉ | Return to Nature</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <a class="skip" href="#shop">Skip to shop</a>
+
+  <header class="site-header">
+    <a href="#top" class="wordmark" aria-label="MOSSÉ home">MOSSÉ</a>
+    <nav aria-label="Categories">
+      <a href="#shop" data-filter="shower">Shower</a>
+      <a href="#shop" data-filter="aromatherapy">Aromatherapy</a>
+      <a href="#shop" data-filter="body">Bath &amp; Body</a>
+      <a href="#shop" data-filter="home">Home</a>
+      <a href="#shop" data-filter="tea">Tea</a>
+      <a href="#shop" data-filter="gifts">Gifts</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" type="button">Bag <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="tagline">Return to nature. Reconnect with yourself.</p>
+        <h1>Turn your everyday shower into a mindful escape.</h1>
+        <p class="lede">MOSSÉ makes botanical wellness that fits into an ordinary day. Start with shower tablets that release fragrance in the steam, then add a roll-on, a candle or a tea blend.</p>
+        <a class="btn" href="#shop">Shop the collection</a>
+      </div>
+      <figure class="hero-img">
+        <img src="images/hero-lifestyle.png" alt="Three MOSSÉ shower tablets on a stone tray beside a Ritual Shower Tablets box and a lit candle">
+      </figure>
+    </section>
+
+    <section class="story" aria-labelledby="story-title">
+      <h2 id="story-title">A little moment for a calmer, greener world.</h2>
+      <div>
+        <p>MOSSÉ was started on a simple belief: wellness should be effortless, beautiful and sustainable. We design nature-inspired products that help you slow down, breathe deeper and live more intentionally, while caring for the planet we share.</p>
+        <ul class="pillars">
+          <li>Sustainable</li>
+          <li>Mindful living</li>
+          <li>A greener tomorrow</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="shop" aria-labelledby="shop-title">
+      <div class="shop-head">
+        <h2 id="shop-title">The collection</h2>
+        <div class="filters" role="group" aria-label="Filter products">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="shower" aria-pressed="false">Shower</button>
+          <button type="button" data-filter="aromatherapy" aria-pressed="false">Aromatherapy</button>
+          <button type="button" data-filter="body" aria-pressed="false">Bath &amp; Body</button>
+          <button type="button" data-filter="home" aria-pressed="false">Home</button>
+          <button type="button" data-filter="tea" aria-pressed="false">Tea</button>
+          <button type="button" data-filter="gifts" aria-pressed="false">Gifts</button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="commit" aria-labelledby="commit-title">
+      <div>
+        <h2 id="commit-title">Gentle on your skin. Kinder to our planet.</h2>
+        <p>We are working toward packaging and ingredients that ask less of the planet. Some claims are still being checked with suppliers before launch, and we will say so when they are not yet verified.</p>
+      </div>
+      <ul class="commit-list">
+        <li><strong>Plastic-free packaging</strong> where it is practical for each product.</li>
+        <li><strong>Recycled cardboard and paper</strong> for boxes, labels and sleeves.</li>
+        <li><strong>Clear disposal instructions</strong> printed on every box.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p class="wordmark">MOSSÉ</p>
+      <p>Return to nature. Reconnect with yourself.</p>
+    </div>
+    <div>
+      <p>www.mosse.com</p>
+      <p>@mosse.wellness</p>
+      <p class="fine">MOSSÉ is a fictional brand made for a university project. Prices are illustrative.</p>
+    </div>
+  </footer>
+
+  <!-- Product details -->
+  <dialog id="productDlg" aria-labelledby="productTitle">
+    <button class="close" type="button" aria-label="Close product">Close</button>
+    <div id="productBody"></div>
+  </dialog>
+
+  <!-- Bag and checkout -->
+  <dialog id="cartDlg" aria-labelledby="cartTitle">
+    <button class="close" type="button" aria-label="Close bag">Close</button>
+    <div class="bag" id="cartBody"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
